@@ -10,25 +10,27 @@ I enjoy working across software development, data engineering, machine learning,
 
 ### 🛠️ Tech Stack
 
-**Programming Languages**
+**Languages & Web Development**
 
-`Python` `Java` `C` `SQL`
-
-**Web Development**
-
-`HTML5` `CSS3` `JavaScript` `React` `Node.js` `Express.js` `Tailwind CSS`
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs,tailwind](https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs,tailwind)" />
+\</p>
 
 **Machine Learning & Data Science**
 
-`PyTorch` `TensorFlow` `Pandas` `NumPy` `Matplotlib`
+\<p>   \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,numpy](https://skillicons.dev/icons?i=pytorch,tensorflow,numpy)" /> \</p>
 
 **Databases & Backend**
 
-`PostgreSQL` `MySQL` `Supabase` `Flask`
+\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,supabase,flask](https://skillicons.dev/icons?i=postgres,mysql,supabase,flask)" /> \</p>
 
 **Cloud, DevOps & Tools**
 
-`Kubernetes` `Docker` `Helm` `Kind` `k6` `Goldilocks` `Git` `GitHub` `Postman` `MicroStrategy` `Tableau` `Apache Airflow`
+\<p>   \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,vscode](https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,vscode)" /> \</p>
+
+**Additional Tools**
+
+`Apache Airflow` · `Helm` · `Kind` · `k6` · `Goldilocks` · `MicroStrategy` · `Tableau` · `Matplotlib` · `Pandas`
 
 ---
 
