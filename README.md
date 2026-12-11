@@ -1,85 +1,94 @@
-# Hey, I'm Rakshit Panwar 👋
+<div align="center">
 
-### Computer Science Student · Software Developer · Data & AI Enthusiast
+<!-- Optional: uncomment once you add a 1280x320 banner to /assets/banner.png -->
+<!-- <img src="./assets/banner.png" alt="Rakshit Panwar Banner" width="100%" /> -->
 
-I'm a Computer Science and Engineering student at Dayananda Sagar University, Bengaluru, interested in building practical software solutions and exploring the intersection of data, technology, and intelligent systems.
+# Rakshit Panwar
 
-I enjoy working across software development, data engineering, machine learning, and analytics — from building responsive web applications to experimenting with intelligent data-driven solutions.
+**CS & Engineering @ DSU Bengaluru · Software, Data & AI**
 
----
+<p>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/YOUR_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-### 🛠️ Tech Stack
-
-**Languages & Web Development**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs,tailwind](https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs,tailwind)" />
-\</p>
-
-**Machine Learning & Data Science**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,numpy](https://skillicons.dev/icons?i=pytorch,tensorflow,numpy)" /> \</p>
-
-**Databases & Backend**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,supabase,flask](https://skillicons.dev/icons?i=postgres,mysql,supabase,flask)" /> \</p>
-
-**Cloud, DevOps & Tools**
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,vscode](https://skillicons.dev/icons?i=docker,kubernetes,git,github,postman,vscode)" /> \</p>
-
-**Additional Tools**
-
-`Apache Airflow` · `Helm` · `Kind` · `k6` · `Goldilocks` · `MicroStrategy` · `Tableau` · `Matplotlib` · `Pandas`
+</div>
 
 ---
 
-### 🚀 Featured Projects
+### About
 
-[**Yojana Sahayak**](https://github.com/rakshitpanwar/yojana-sahayak)
-
-AI-powered assistant that helps users discover Indian government schemes, verify eligibility, and understand benefits in English, Hindi, and Hinglish.
-
-`Python` `Machine Learning` `PostgreSQL` `pgvector`
-
-[**ReFyn – Automated ETL & Analytics Platform**](https://github.com/rakshitpanwar/ReFyn-Automated-ETL-pipeline)
-
-A collaborative data engineering platform built with Nagratana, automating data processing and providing analytics through interactive dashboards.
-
-`Python` `Flask` `PostgreSQL` `Docker` `Apache Airflow`
-
-[**Nokia × DSU – Kubernetes Performance Benchmarking**](#)
-
-Industry project focused on benchmarking cloud-native applications through Kubernetes deployments, resource monitoring, and load testing.
-
-`Kubernetes` `Docker` `Helm` `k6` `Goldilocks`
-
-[**Hybrid CNN-ANFIS – Signature Verification**](https://github.com/rakshitpanwar/hybrid-cnn-anfis-forgery-detection)
-
-Hybrid VGG16 and ANFIS-based offline signature verification system, achieving 96.6% accuracy on the CEDAR dataset.
-
-`Python` `TensorFlow` `PyTorch` `VGG16`
-
-[**Drizzle Weather**](https://github.com/rakshitpanwar/drizzle-weather-app)
-
-A weather application built with JavaScript, featuring a clean and interactive user interface.
-
-`JavaScript` `HTML` `CSS`
+CS undergrad in Bengaluru building practical software at the intersection of **data engineering**, **applied AI**, and **full-stack systems**. I like turning messy real-world problems into clean, working products—from automated ETL pipelines to cloud-native benchmarking.
 
 ---
 
-### 🌱 Currently Exploring
+### Featured Projects
 
-- Data Engineering & Analytics
-- Machine Learning & AI
-- Cloud-Native Technologies
-- Full-Stack Development
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/YOUR_USERNAME/yojana-sahayak">Yojana Sahayak</a></strong>
+      <br /><br />
+      AI assistant that helps users discover Indian government schemes, verify eligibility, and understand benefits in English, Hindi, and Hinglish.
+      <br /><br />
+      <code>Python</code> <code>ML</code> <code>PostgreSQL</code> <code>pgvector</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://nagratana.github.io/ReFyn-Automated-ETL-pipeline/">ReFyn — Automated ETL & Analytics</a></strong>
+      <br /><br />
+      Collaborative data engineering platform built with Nagratana that automates messy data processing and serves interactive analytics dashboards.
+      <br /><br />
+      <code>Python</code> <code>Flask</code> <code>PostgreSQL</code> <code>Docker</code> <code>Airflow</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/YOUR_USERNAME/nokia-k8s-benchmarking">Nokia × DSU — K8s Benchmarking</a></strong>
+      <br /><br />
+      Industry project benchmarking cloud-native workloads through Kubernetes deployments, resource right-sizing, and automated load testing.
+      <br /><br />
+      <code>Kubernetes</code> <code>Docker</code> <code>Helm</code> <code>k6</code> <code>Goldilocks</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/YOUR_USERNAME/hybrid-cnn-anfis">Hybrid CNN–ANFIS Signature Verification</a></strong>
+      <br /><br />
+      Offline signature verification system combining VGG16 feature extraction with ANFIS, achieving <strong>96.6% accuracy</strong> on the CEDAR dataset.
+      <br /><br />
+      <code>Python</code> <code>PyTorch</code> <code>TensorFlow</code> <code>VGG16</code>
+    </td>
+  </tr>
+</table>
+
+> **Also built:** [Drizzle Weather](https://github.com/YOUR_USERNAME/drizzle-weather) — clean, interactive weather app built with vanilla JavaScript, HTML, and CSS.
 
 ---
 
-### 🤝 Connect With Me
+### Tech Stack
 
-[LinkedIn](https://www.linkedin.com/in/rakshitpanwar18/) · [Email](mailto\:rakshitp.2810@gmail.com) · [GitHub](https://github.com/rakshitpanwar)
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages & Web** | Python, Java, C, JavaScript, React, Node.js, HTML, CSS, Tailwind CSS |
+| **Data & AI** | PyTorch, TensorFlow, Pandas, NumPy, Matplotlib, Apache Airflow, Tableau, MicroStrategy |
+| **Databases & Backend** | PostgreSQL, pgvector, MySQL, Supabase, Flask |
+| **Cloud & DevOps** | Docker, Kubernetes, Helm, Kind, k6, Goldilocks, Git, Postman |
+
+<details>
+  <summary>View visual icon stack</summary>
+  <br />
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=python,java,c,js,react,nodejs,tailwind,pytorch,tensorflow,postgres,mysql,supabase,flask,docker,kubernetes,git,github,postman,vscode&perline=10" alt="Tech Stack Icons" />
+  </p>
+</details>
 
 ---
 
+### Currently Exploring
+
+`Data Engineering & Analytics` · `Applied ML & RAG Systems` · `Cloud-Native Infrastructure` · `Full-Stack Engineering`
