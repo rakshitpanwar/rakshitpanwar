@@ -29,6 +29,7 @@ I enjoy working across software development, data engineering, machine learning,
 **Cloud, DevOps & Tools**
 
 `Kubernetes` `Docker` `Helm` `Kind` `k6` `Goldilocks` `Git` `GitHub` `Postman` `MicroStrategy` `Tableau` `Apache Airflow`
+
 ---
 
 ### 🚀 Featured Projects
