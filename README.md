@@ -12,46 +12,23 @@ I enjoy working across software development, data engineering, machine learning,
 
 **Programming Languages**
 
-
-
-\
-
+`Python` `Java` `C` `SQL`
 
 **Web Development**
 
-
-
-
-
-
-\
-
+`HTML5` `CSS3` `JavaScript` `React` `Node.js` `Express.js` `Tailwind CSS`
 
 **Machine Learning & Data Science**
 
-
-
-
-\
-
+`PyTorch` `TensorFlow` `Pandas` `NumPy` `Matplotlib`
 
 **Databases & Backend**
 
-
-\
-
+`PostgreSQL` `MySQL` `Supabase` `Flask`
 
 **Cloud, DevOps & Tools**
 
-
-
-
-
-
-
-\
-
-
+`Kubernetes` `Docker` `Helm` `Kind` `k6` `Goldilocks` `Git` `GitHub` `Postman` `MicroStrategy` `Tableau` `Apache Airflow`
 ---
 
 ### 🚀 Featured Projects
