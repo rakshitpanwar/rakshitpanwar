@@ -81,6 +81,3 @@ A weather application built with JavaScript, featuring a clean and interactive u
 
 ---
 
-\<p align="center">
-&#x20; \<i>Always learning. Always building.\</i>
-\</p>
